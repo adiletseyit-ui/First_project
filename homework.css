@@ -1,0 +1,99 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background-color: #f3e5d8;
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+  display: flex;
+  justify-content: center;
+  padding: 2rem;
+}
+
+.card {
+  background: white;
+  max-width: 600px;
+  border-radius: 16px;
+  padding: 2rem;
+}
+
+.recipe-image {
+  width: 100%;
+  border-radius: 12px;
+  margin-bottom: 1.5rem;
+}
+
+h1 {
+  font-size: 1.8rem;
+  margin-bottom: 1rem;
+}
+
+.description {
+  color: #555;
+  margin-bottom: 1.5rem;
+}
+
+.prep-time {
+  background-color: #fff7fc;
+  padding: 1rem;
+  border-radius: 8px;
+  margin-bottom: 1.5rem;
+}
+
+.prep-time h2 {
+  color: #7b284f;
+  font-size: 1rem;
+  margin-bottom: 0.5rem;
+}
+
+.prep-time ul {
+  list-style: disc;
+  margin-left: 1.5rem;
+  color: #444;
+}
+
+.ingredients,
+.instructions,
+.nutrition {
+  margin-bottom: 1.5rem;
+}
+
+h2 {
+  font-size: 1.3rem;
+  color: #7b284f;
+  margin-bottom: 0.8rem;
+}
+
+.ingredients ul {
+  list-style: disc;
+  margin-left: 1.5rem;
+}
+
+.instructions ol {
+  list-style: decimal;
+  margin-left: 1.5rem;
+}
+
+.instructions li {
+  margin-bottom: 0.7rem;
+  line-height: 1.4;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 0.5rem;
+}
+
+td {
+  padding: 0.5rem 0;
+  border-bottom: 1px solid #ddd;
+}
+
+.value {
+  font-weight: bold;
+  color: #7b284f;
+  text-align: right;
+}
